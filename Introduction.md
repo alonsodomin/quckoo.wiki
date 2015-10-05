@@ -17,19 +17,19 @@ These are the most common terms used across the documentation to describe the pl
 
 ## Topology
 
-![Topology](https://github.com/alonsodomin/chronos/blob/master/docs/img/Topology.jpg)
+![Topology](https://github.com/alonsodomin/kairos/blob/master/docs/img/Topology.jpg)
 
 ## How does it work?
 
 ### Registering Jobs
 
-Chronos doesn't know anything about jobs that haven't been registered in within the system yet. So before being able
-to schedule any kind of task, we first need to tell Chronos what are the specific details of that kind of task
+Kairos doesn't know anything about jobs that haven't been registered in within the system yet. So before being able
+to schedule any kind of task, we first need to tell Kairos what are the specific details of that kind of task
 implementation.
  
 Following diagram shows how this process works: 
 
-![Register Job Workflow](https://github.com/alonsodomin/chronos/blob/master/docs/img/RegisterJobWorkflow.jpg)
+![Register Job Workflow](https://github.com/alonsodomin/kairos/blob/master/docs/img/RegisterJobWorkflow.jpg)
 
 It is itself quite self-explanatory and compound of the following steps:
 
@@ -46,7 +46,7 @@ phases until it reaches the point in which a specific task has been completed.
 
 Following diagram tries to depict this process:
 
-![Schedule Job Workflow](https://github.com/alonsodomin/chronos/blob/master/docs/img/ScheduleJobWorkflow.jpg)
+![Schedule Job Workflow](https://github.com/alonsodomin/kairos/blob/master/docs/img/ScheduleJobWorkflow.jpg)
 
 The set of steps of this process are as follows:
 
