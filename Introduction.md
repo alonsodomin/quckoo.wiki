@@ -23,7 +23,7 @@ These are the most common terms used across the documentation to describe the pl
 
 ### Registering Jobs
 
-Kairos doesn't know anything about jobs that haven't been registered in within the system yet. So before being able
+Cuckoo doesn't know anything about jobs that haven't been registered in within the system yet. So before being able
 to schedule any kind of task, we first need to tell Kairos what are the specific details of that kind of task
 implementation.
  
