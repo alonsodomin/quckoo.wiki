@@ -81,9 +81,7 @@ be resilient to failures the following decisions have been taking so far:
   that know they have been scheduled, what it's their timeout, etc. Executions themselves supervise the task queue
   which was associated with them and in case the queue is lost they must be able to re-enqueue themselves in another
   instance of the queue somewhere else in the cluster.
- 4. Execution plans are not persisted to disk yet, but some research is being done to be able to do so and store
-  them in shards along with the execution instances under their supervision. This will allow to recover scheduled
-  executions (and re-schedule them) in case of a node failure.
+ 4. Execution plans are also persisted to disk, and sharded across the cluster too. This gives linear scalability of the master nodes.
  5. Workers live outside the cluster as ad hoc nodes. They register themselves to all the scheduler instances
   available in the cluster and when they are idle they request new work to any of those instances.
  6. Still not available in current implementation is an execution retry process (this kind of processes are usually
